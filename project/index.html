@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AttackShark X11</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+ <!-- MOBILE SIDE MENU -->
+<div id="mobileSideMenu">
+  <a href="#home">Home</a>
+  <a href="#description">Description</a>
+  <a href="#breakdown">Breakdown</a>
+  <a href="#features">Features</a>
+  <a href="#shop">Shop</a>
+  <a href="#specs">Specs</a>
+  <a href="#dock">Dock</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="nav-left">
+    <img 
+      class="nav-logo theme-img" 
+      src="images/logo-dark.png" 
+      data-dark="images/logo-dark.png" 
+      data-light="images/logo-light.png" 
+      alt="AttackShark Logo"
+    >
+    <h2>ATTACKSHARK</h2>
+  </div>
+
+  <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+  
+  <div class="nav-center">
+    <a href="#home">Home</a>
+    <a href="#description">Description</a>
+    <a href="#breakdown">Breakdown</a>
+    <a href="#features">Features</a>
+    <a href="#shop">Shop</a>
+    <a href="#specs">Specs</a>
+    <a href="#contact">Contact</a>
+  </div>
+  
+  <div class="nav-right">
+    <button id="themeBtn">⏾</button>
+    <button id="cartBtn" class="cart-btn">🛒<span id="cartCount">0</span></button>
+  </div>
+</nav>
+  <!-- HERO / HOME SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="tag">PRO GAMING GEAR</span>
+      <h1>ATTACKSHARK <span>X11</span></h1>
+      <h2>3-Mode Docking Charger 1K Mouse</h2>
+      <p class="specs">PAW3311 Sensor • HUANO 20M Switches • TTC Encoder</p>
+      <p class="connection">Wired + 2.4G + Bluetooth 5.2 Connections</p>
+      <button class="btn" onclick="scrollToSection('description')">PLAY ADVANCED</button>
+    </div>
+  </section>
+
+  <!-- DESCRIPTION INTRO -->
+  <section id="description" class="description">
+    <h1>What is AttackShark X11?</h1>
+    <div class="scroll-arrow" onclick="scrollToSection('descriptionBox')">↓</div>
+  </section>
+
+  <!-- DESCRIPTION BOX -->
+  <section class="description-box" id="descriptionBox">
+    <h2>About AttackShark X11</h2>
+    <p>
+      The AttackShark X11 is a professional gaming mouse equipped with the PAW3311 Sensor,
+      HUANO 20M switches, and TTC Encoder. Experience smooth and precise tracking with
+      3-mode connectivity: Wired, 2.4G Wireless, and Bluetooth 5.2.
+    </p>
+  </section>
+
+  <!-- BREAKDOWN SECTION -->
+  <section class="breakdown" id="breakdown">
+    <h2>Mouse Breakdown</h2>
+    <img class="theme-img" src="images/product-dark.png" data-dark="images/product-dark.png" data-light="images/product-light.png" alt="AttackShark X11">
+    
+    <!-- TIMELINE -->
+    <div class="timeline">
+      <div class="center-line"></div>
+      
+      <div class="timeline-item left">
+        <img class="theme-img" src="images/t1-dark.png" data-dark="images/t1-dark.png" data-light="images/t1-light.png" alt="Lightweight Case">
+        <div class="content">
+          <h3>Lightweight Material Case</h3>
+          <p>High-strength outer shell reduces hand strain and increases movement speed.</p>
+        </div>
+      </div>
+      
+      <div class="timeline-item right">
+        <img class="theme-img" src="images/t2-dark.png" data-dark="images/t2-dark.png" data-light="images/t2-light.png" alt="Curved Keys">
+        <div class="content">
+          <h3>Engineering Curved Keys</h3>
+          <p>Contoured main buttons shaped to fit the natural curve of your fingers for comfort.</p>
+        </div>
+      </div>
+      
+      <div class="timeline-item left">
+        <img class="theme-img" src="images/t3-dark.png" data-dark="images/t3-dark.png" data-light="images/t3-light.png" alt="Lithium Battery">
+        <div class="content">
+          <h3>Lithium Battery</h3>
+          <p>Compact rechargeable power cell for wireless operation.</p>
+        </div>
+      </div>
+      
+      <div class="timeline-item right">
+        <img class="theme-img" src="images/t4-dark.png" data-dark="images/t4-dark.png" data-light="images/t4-light.png" alt="PAW3311 Sensor">
+        <div class="content">
+          <h3>PAW3311 Sensor</h3>
+          <p>High-precision optical sensor for smooth and accurate tracking.</p>
+        </div>
+      </div>
+      
+      <div class="timeline-item left">
+        <img class="theme-img" src="images/t5-dark.png" data-dark="images/t5-dark.png" data-light="images/t5-light.png" alt="TTC Encoder">
+        <div class="content">
+          <h3>TTC Encoder</h3>
+          <p>Scroll wheel mechanism provides distinct tactile "notches" during use.</p>
+        </div>
+      </div>
+      
+      <div class="timeline-item right">
+        <img class="theme-img" src="images/t6-dark.png" data-dark="images/t6-dark.png" data-light="images/t6-light.png" alt="HUANO Switches">
+        <div class="content">
+          <h3>HUANO White Spots</h3>
+          <p>Durable mechanical switches known for a tactile and clicky feel.</p>
+        </div>
+      </div>
+      
+      <div class="timeline-item left">
+        <img class="theme-img" src="images/t7-dark.png" data-dark="images/t7-dark.png" data-light="images/t7-light.png" alt="Mouse Bottom Case">
+        <div class="content">
+          <h3>Mouse Bottom Case</h3>
+          <p>Base frame holds all internal parts and glides smoothly across surfaces.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features" id="features">
+    <h2>Powerful Performance</h2>
+    <div class="feature-grid">
+      <div class="feature">
+        <h4>PAW3311 Sensor</h4>
+        <p>High precision tracking for gaming and work.</p>
+      </div>
+      <div class="feature">
+        <h4>HUANO 20M Clicks</h4>
+        <p>Durable switches rated for 20 million clicks.</p>
+      </div>
+      <div class="feature">
+        <h4>TTC Encoder</h4>
+        <p>Smooth and accurate scroll wheel control.</p>
+      </div>
+      <div class="feature">
+        <h4>3-Mode Connection</h4>
+        <p>Wired, 2.4G Wireless, and Bluetooth 5.2.</p>
+      </div>
+    </div>
+  </section>
+
+<!-- SHOP SECTION -->
+<section class="shop" id="shop">
+  <h2>Shop</h2>
+  
+  <div class="shop-grid">
+    <!-- Product 1 -->
+    <div class="shop-item">
+      <div class="shop-image">
+        <img class="theme-img" src="images/sticker-dark.png" data-dark="images/sticker-dark.png" data-light="images/sticker-light.png" alt="Sticker">
+      </div>
+      <div class="shop-info">
+        <h3 class="product-name" data-dark="AttackShark X11 Black Sticker" data-light="AttackShark X11 White Sticker">AttackShark X11 Black Sticker</h3>
+        <p class="price">$79.99</p>
+        <button class="btn" id="addToCartBtn">ADD TO CART</button>
+      </div>
+    </div>
+    
+    <!-- Product 2 -->
+    <div class="shop-item">
+      <div class="shop-image">
+        <img class="theme-img" src="images/sticker2-dark.png" data-dark="images/sticker2-dark.png" data-light="images/sticker2-light.png" alt="Sticker Pro">
+      </div>
+      <div class="shop-info">
+        <h3 class="product-name" data-dark="AttackShark X11 Black" data-light="AttackShark X11 White">AttackShark X11 Black</h3>
+        <p class="price">$79.99</p>
+        <button class="btn" id="addToCartBtn2">ADD TO CART</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- SPECS SECTION -->
+  <section class="specs" id="specs">
+    <h2>Technical Specifications</h2>
+    <div class="specs-container">
+      <div class="spec-card">
+        <div class="spec-row"><span>MODEL</span><span>X11</span></div>
+        <div class="spec-row"><span>DPI</span><span>22000</span></div>
+        <div class="spec-row"><span>WEIGHT</span><span>63g</span></div>
+      </div>
+      <div class="spec-card">
+        <div class="spec-row"><span>SENSOR</span><span>PAW3311</span></div>
+        <div class="spec-row"><span>BATTERY</span><span>300mAh</span></div>
+        <div class="spec-row"><span>RATE</span><span>1000Hz</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCK SECTION -->
+  <section class="dock" id="dock">
+    <h2>RGB Charging Dock</h2>
+    <div class="rgb-box"></div>
+    <p>Magnetic fast charging for your AttackShark X11.</p>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@attackshark.com</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Gaming Mouse</p>
+  </footer>
+
+  <!-- STATUS POPUP -->
+  <div id="statusPopup" class="status-popup">
+    <div class="status-box">
+      <div id="statusIcon" class="status-icon"></div>
+      <h3 id="statusTitle"></h3>
+      <p id="statusText"></p>
+    </div>
+  </div>
+
+<!-- CART MODAL -->
+<div id="cartModal" class="cart-modal">
+  <div class="cart-box">
+    <h2>Shopping Cart</h2>
+    
+    <div class="cart-items-container">
+      <!-- Items render here -->
+    </div>
+    
+    <hr>
+    
+    <p class="cart-total">Total: $<span id="cartTotal">0.00</span></p>
+    
+    <div class="cart-actions">
+      <button class="btn" id="checkoutBtn">CHECKOUT</button>
+      <button class="btn cancel" id="closeCart">CLOSE</button>
+    </div>
+  </div>
+</div>
+
+  <!-- SCRIPTS -->
+  <script src="script.js"></script>
+</body>
+</html>
